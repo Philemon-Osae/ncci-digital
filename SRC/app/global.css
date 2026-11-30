@@ -7,18 +7,19 @@
 
 
 :root {
-  --color-primary: #174A91;
-  --color-primary-dark: #0C2D5B;
-  --color-primary-light: #EDF6FF;
+  --color-primary: #2BB3E7;
+  --color-primary-dark: #087AA8;
+  --color-primary-light: #EAF8FE;
 
-  --color-gold: #58A9E8;
-  --color-gold-light: #B9DEFA;
+  --color-accent: #58C4ED;
+  --color-accent-light: #C9EEFC;
 
   --color-background: #FFFFFF;
-  --color-surface: #F7FAFE;
-  --color-text: #172B45;
-  --color-muted: #687B91;
-  --color-border: #DFEAF5;
+  --color-surface: #F7FCFF;
+
+  --color-text: #20242A;
+  --color-muted: #687785;
+  --color-border: #DCEEF6;
 
   --font-heading: Georgia, "Times New Roman", serif;
   --font-body: Arial, Helvetica, sans-serif;

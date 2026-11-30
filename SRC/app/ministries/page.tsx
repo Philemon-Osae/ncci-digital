@@ -136,15 +136,19 @@ export default function MinistriesPage() {
               <article
                 className="ministry-feature-card"
                 key={ministry.number}
-              >
-                <div className="ministry-image">
-                  <Image
-                    src={ministry.image}
-                    alt={`${ministry.name} ministry`}
-                    fill
-                    sizes="(max-width: 680px) 100vw, (max-width: 1000px) 50vw, 33vw"
-                    className="ministry-photo"
-                  />
+              ><div className="ministry-image">
+  <span className="ministry-image-number">
+    {ministry.number}
+  </span>
+
+  <span className="ministry-image-abbreviation">
+    {ministry.abbreviation}
+  </span>
+
+  <span className="ministry-image-caption">
+    NEW CREATION CHAPEL INTERNATIONAL
+  </span>
+</div>
 
                   <span className="ministry-image-number">
                     {ministry.number}

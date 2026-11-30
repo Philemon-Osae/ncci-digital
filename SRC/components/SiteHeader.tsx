@@ -1,4 +1,6 @@
 
+import Image from "next/image";
+
 type SiteHeaderProps = {
   activePath?: string;
 };
@@ -19,18 +21,19 @@ export default function SiteHeader({
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <a href="/" className="brand" aria-label="NCCI homepage">
-          <span className="brand-mark">NCCI</span>
-
-          <span className="brand-text">
-            <span className="brand-name">
-              NEW CREATION CHAPEL
-            </span>
-
-            <span className="brand-subtitle">
-              INTERNATIONAL
-            </span>
-          </span>
+        <a
+          href="/"
+          className="brand"
+          aria-label="New Creation Chapel International home"
+        >
+          <Image
+            src="/images/ncci-logo.png"
+            alt="New Creation Chapel International logo"
+            width={190}
+            height={76}
+            priority={activePath === "/"}
+            className="brand-logo"
+          />
         </a>
 
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -59,10 +62,10 @@ export default function SiteHeader({
 
         <details className="mobile-menu">
           <summary aria-label="Open navigation menu">
-            <span className="menu-icon">
-              <span />
-              <span />
-              <span />
+            <span>MENU</span>
+
+            <span className="menu-icon" aria-hidden="true">
+              ☰
             </span>
           </summary>
 
@@ -86,7 +89,7 @@ export default function SiteHeader({
             ))}
 
             <a href="/visit" className="mobile-visit-link">
-              Plan a Visit
+              Plan a Visit →
             </a>
           </nav>
         </details>
@@ -94,4 +97,3 @@ export default function SiteHeader({
     </header>
   );
 }
-

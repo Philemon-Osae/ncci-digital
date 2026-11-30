@@ -2,6 +2,7 @@
 const exploreLinks = [
   { label: "Home", href: "/" },
   { label: "About NCCI", href: "/about" },
+  { label: "Leadership", href: "/leadership" },
   { label: "Sermons & Media", href: "/sermons" },
   { label: "Ministries", href: "/ministries" },
   { label: "Events", href: "/events" },
@@ -12,7 +13,7 @@ const exploreLinks = [
 const socialLinks = [
   {
     label: "Facebook",
-    href: "https://www.facebook.com/newcreationchapel/",
+    href: "https://share.google/WJ8zla5i4SvISXixx",
   },
   {
     label: "Instagram",

@@ -3253,3 +3253,607 @@
 }
 
 
+/* =========================================
+   GIVE / ONLINE GIVING PAGE
+========================================= */
+
+.give-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0 110px;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(255, 255, 255, 0.15),
+      transparent 32%
+    ),
+    linear-gradient(115deg, #063c60 0%, #087aa8 55%, #2bb3e7 100%);
+}
+
+.give-hero::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  right: -130px;
+  bottom: -260px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 45px rgba(255, 255, 255, 0.035),
+    0 0 0 90px rgba(255, 255, 255, 0.025);
+}
+
+.give-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.give-eyebrow {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #c9eeFC;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.give-hero h1 {
+  max-width: 800px;
+  margin: 0 0 24px;
+  font-family: Georgia, serif;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.give-hero h1 span {
+  display: block;
+  color: #c9eeFC;
+}
+
+.give-hero-content > p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.give-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.give-hero .button-outline {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.65);
+  background: transparent;
+}
+
+.give-hero .button-outline:hover {
+  color: #087aa8;
+  background: #ffffff;
+}
+
+/* INTRODUCTION */
+
+.give-intro-section {
+  background: #ffffff;
+}
+
+.give-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+  align-items: start;
+}
+
+.give-intro-grid .section-heading {
+  max-width: 500px;
+}
+
+.give-intro-copy p {
+  margin: 0 0 20px;
+  color: #687785;
+  font-size: 1rem;
+  line-height: 1.95;
+}
+
+.give-intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* SCRIPTURE */
+
+.give-scripture-section {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 20px;
+  color: #ffffff;
+  text-align: center;
+  background: #087aa8;
+}
+
+.give-scripture-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.give-scripture-symbol {
+  display: block;
+  height: 55px;
+  color: #c9eefc;
+  font-family: Georgia, serif;
+  font-size: 6rem;
+  line-height: 1;
+}
+
+.give-scripture-inner blockquote {
+  margin: 20px 0 25px;
+  font-family: Georgia, serif;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.give-scripture-reference {
+  color: #c9eefc;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* GIVING PRINCIPLES */
+
+.give-principles-section {
+  background: #f7fcff;
+}
+
+.give-section-heading {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.give-section-heading .section-heading {
+  margin-bottom: 16px;
+}
+
+.give-section-heading .section-description {
+  margin: 0 auto;
+}
+
+.give-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.give-principle-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 275px;
+  padding: 35px 30px;
+  border: 1px solid #dceef6;
+  border-radius: 16px;
+  background: #ffffff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.give-principle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(8, 122, 168, 0.09);
+}
+
+.give-principle-number {
+  color: #9bcfe5;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.give-principle-symbol {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin: 25px 0 20px;
+  border-radius: 14px;
+  color: #087aa8;
+  background: #eaf8fe;
+  font-size: 1.5rem;
+}
+
+.give-principle-card h3 {
+  margin: 0 0 12px;
+  color: #20242a;
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+.give-principle-card p {
+  margin: 0;
+  color: #687785;
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+/* GIVING INFORMATION */
+
+.give-information-section {
+  background: #ffffff;
+}
+
+.give-information-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.give-information-copy .section-heading {
+  max-width: 550px;
+}
+
+.give-information-copy .section-description {
+  max-width: 540px;
+  margin-bottom: 30px;
+}
+
+.give-information-note {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid #dceef6;
+  border-radius: 12px;
+  background: #f7fcff;
+}
+
+.give-note-symbol {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: #087aa8;
+  font-weight: 700;
+}
+
+.give-information-note strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #20242a;
+  font-size: 0.95rem;
+}
+
+.give-information-note p {
+  margin: 0;
+  color: #687785;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.give-secure-panel {
+  padding: 45px 38px;
+  border: 1px solid #dceef6;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(43, 179, 231, 0.13),
+      transparent 40%
+    ),
+    #f7fcff;
+  text-align: center;
+}
+
+.give-secure-icon {
+  display: flex;
+  width: 65px;
+  height: 65px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  border-radius: 20px;
+  color: #087aa8;
+  background: #e0f4fc;
+  font-size: 1.9rem;
+}
+
+.give-secure-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: #087aa8;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.give-secure-panel h3 {
+  margin: 0 0 15px;
+  color: #20242a;
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  line-height: 1.35;
+}
+
+.give-secure-panel > p {
+  margin: 0 0 25px;
+  color: #687785;
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
+
+.give-secure-panel .button {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.give-secure-footnote {
+  display: block;
+  margin-top: 20px;
+  color: #82909b;
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+.give-faq-section {
+  background: #f7fcff;
+}
+
+.give-faq-list {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.give-faq-item {
+  margin-bottom: 14px;
+  padding: 0 24px;
+  border: 1px solid #dceef6;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.give-faq-item summary {
+  display: flex;
+  min-height: 75px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #20242a;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  list-style: none;
+}
+
+.give-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.give-faq-toggle {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #087aa8;
+  background: #eaf8fe;
+  font-size: 0.75rem;
+}
+
+.give-faq-item[open] .give-faq-toggle {
+  color: #ffffff;
+  background: #087aa8;
+}
+
+.give-faq-item > p {
+  margin: 0;
+  padding: 0 40px 24px 0;
+  color: #687785;
+  font-size: 0.93rem;
+  line-height: 1.85;
+}
+
+/* FINAL CTA */
+
+.give-cta-section {
+  position: relative;
+  overflow: hidden;
+  padding: 95px 20px;
+  color: #ffffff;
+  text-align: center;
+  background: linear-gradient(120deg, #063c60, #087aa8, #2bb3e7);
+}
+
+.give-cta-section::before {
+  content: "";
+  position: absolute;
+  top: -180px;
+  left: -130px;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 50px rgba(255, 255, 255, 0.035),
+    0 0 0 100px rgba(255, 255, 255, 0.025);
+}
+
+.give-cta-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.give-cta-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #c9eefc;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.give-cta-inner h2 {
+  margin: 0 0 20px;
+  font-family: Georgia, serif;
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.give-cta-inner h2 span {
+  display: block;
+  color: #c9eefc;
+}
+
+.give-cta-inner > p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.give-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.give-cta-section .button-outline {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.65);
+  background: transparent;
+}
+
+.give-cta-section .button-outline:hover {
+  color: #087aa8;
+  background: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .give-intro-grid {
+    gap: 45px;
+  }
+
+  .give-information-grid {
+    gap: 40px;
+  }
+
+  .give-principles-grid {
+    gap: 16px;
+  }
+
+  .give-principle-card {
+    padding: 28px 22px;
+  }
+}
+
+@media (max-width: 680px) {
+  .give-hero {
+    padding: 90px 0 85px;
+  }
+
+  .give-hero h1 {
+    font-size: 2.8rem;
+    letter-spacing: -1.3px;
+  }
+
+  .give-hero-content > p {
+    font-size: 0.97rem;
+  }
+
+  .give-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .give-hero-actions .button {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .give-intro-grid,
+  .give-information-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .give-scripture-section {
+    padding: 70px 20px;
+  }
+
+  .give-scripture-inner blockquote {
+    font-size: 1.45rem;
+  }
+
+  .give-principles-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .give-principle-card {
+    min-height: auto;
+  }
+
+  .give-secure-panel {
+    padding: 35px 23px;
+  }
+
+  .give-faq-item {
+    padding: 0 17px;
+  }
+
+  .give-faq-item summary {
+    min-height: 70px;
+    font-size: 0.92rem;
+  }
+
+  .give-faq-item > p {
+    padding-right: 5px;
+  }
+
+  .give-cta-section {
+    padding: 75px 20px;
+  }
+
+  .give-cta-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .give-cta-actions .button {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+
+

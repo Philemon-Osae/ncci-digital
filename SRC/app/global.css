@@ -698,3 +698,308 @@
     justify-content: center;
   }
 }
+
+/* =========================================
+   NCCI MINISTRIES PAGE
+========================================= */
+
+.ministries-hero {
+  padding: 100px 0 85px;
+  color: #FFFFFF;
+  background: linear-gradient(
+    120deg,
+    #073B60,
+    #087AA8 65%,
+    #2BB3E7
+  );
+}
+
+.ministries-hero-content {
+  max-width: 850px;
+}
+
+.ministries-eyebrow {
+  margin-bottom: 22px;
+  color: #C9EEFC;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ministries-hero h1 {
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.1;
+  color: #FFFFFF;
+}
+
+.ministries-hero h1 span {
+  color: #B9E9FC;
+}
+
+.ministries-hero-content > p:not(.ministries-eyebrow) {
+  max-width: 620px;
+  color: #EAF8FE;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.ministries-breadcrumb {
+  display: flex;
+  gap: 12px;
+  margin-top: 35px;
+  color: #D8F2FD;
+  font-size: 13px;
+}
+
+.ministries-breadcrumb a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.ministries-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.ministries-directory {
+  padding: 85px 0;
+  background: #F7FCFF;
+}
+
+.ministries-directory-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.ministries-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.ministry-feature-card {
+  overflow: hidden;
+  background: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 17px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.ministry-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(8, 45, 75, 0.09);
+}
+
+.ministry-image {
+  position: relative;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #073B60,
+    #087AA8,
+    #2BB3E7
+  );
+  color: #FFFFFF;
+}
+
+.ministry-image::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.ministry-image-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: #D8F2FD;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ministry-image-abbreviation {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-heading);
+  font-size: 55px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ministry-image-caption {
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
+  color: #D8F2FD;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.ministry-feature-content {
+  padding: 27px 25px;
+}
+
+.ministry-category {
+  margin-bottom: 10px;
+  color: var(--color-primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.ministry-feature-content h3 {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.ministry-abbreviation {
+  margin-top: 6px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ministry-description {
+  min-height: 100px;
+  margin-top: 17px;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ministry-discover-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 17px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.ministry-discover-link span {
+  font-size: 18px;
+}
+
+.ministry-discover-link:hover {
+  color: var(--color-primary);
+}
+
+.ministries-involvement {
+  padding: 85px 0;
+  background: var(--color-primary-light);
+}
+
+.ministries-involvement-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.ministries-involvement-inner > div:first-child {
+  max-width: 650px;
+}
+
+.ministries-involvement h2 {
+  margin: 15px 0;
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 4vw, 46px);
+}
+
+.ministries-involvement-inner > div:first-child > p:last-child {
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ministries-involvement-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  min-width: 190px;
+}
+
+@media (max-width: 1000px) {
+  .ministries-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .ministries-hero {
+    padding: 75px 0 65px;
+  }
+
+  .ministries-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ministries-directory {
+    padding: 65px 0;
+  }
+
+  .ministries-directory-heading {
+    display: block;
+  }
+
+  .ministries-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ministry-image {
+    min-height: 185px;
+  }
+
+  .ministry-description {
+    min-height: auto;
+  }
+
+  .ministries-involvement {
+    padding: 65px 0;
+  }
+
+  .ministries-involvement-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .ministries-involvement-actions {
+    width: 100%;
+  }
+
+  .ministries-involvement-actions .button {
+    width: 100%;
+    justify-content: center;
+  }
+}

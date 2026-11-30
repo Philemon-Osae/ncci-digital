@@ -2601,3 +2601,655 @@
   }
 }
 
+
+/* =========================================
+   CONTACT & PRAYER PAGE
+========================================= */
+
+/* HERO */
+
+.contact-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 125px 0 115px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 45, 75, 0.96) 0%,
+      rgba(8, 122, 168, 0.86) 58%,
+      rgba(43, 179, 231, 0.55) 100%
+    );
+  color: #ffffff;
+}
+
+.contact-hero::after {
+  content: "";
+  position: absolute;
+  right: -130px;
+  bottom: -260px;
+  width: 580px;
+  height: 580px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 65px rgba(255, 255, 255, 0.035),
+    0 0 0 130px rgba(255, 255, 255, 0.025);
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.contact-eyebrow {
+  display: inline-block;
+  margin-bottom: 25px;
+  color: #c9eeFC;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.contact-hero h1 {
+  max-width: 780px;
+  margin: 0 0 24px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.contact-hero h1 span {
+  display: block;
+  color: #bdeaff;
+}
+
+.contact-hero-content > p {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.contact-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.contact-hero .button-primary {
+  background: #ffffff;
+  color: #087aa8;
+  border-color: #ffffff;
+}
+
+.contact-hero .button-primary:hover {
+  background: #eaf8fe;
+  border-color: #eaf8fe;
+}
+
+.contact-hero .button-outline {
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+}
+
+.contact-hero .button-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* INTRODUCTION */
+
+.contact-intro-section {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.contact-intro {
+  max-width: 760px;
+  text-align: center;
+}
+
+.contact-intro .section-heading {
+  margin-bottom: 18px;
+}
+
+.contact-intro .section-description {
+  max-width: 650px;
+  margin-right: auto;
+  margin-left: auto;
+  line-height: 1.9;
+}
+
+/* SECTION HEADINGS */
+
+.contact-section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.contact-section-heading .section-heading {
+  margin-bottom: 16px;
+}
+
+.contact-section-heading .section-description {
+  max-width: 620px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* CONTACT CHANNELS */
+
+.contact-channels-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background: #f7fcff;
+}
+
+.contact-channel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.contact-channel-card {
+  padding: 35px 30px;
+  border: 1px solid #dceef6;
+  border-radius: 16px;
+  background: #ffffff;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-channel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(8, 122, 168, 0.09);
+}
+
+.contact-channel-number {
+  color: #9bdcf5;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.contact-channel-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  margin: 25px 0;
+  border-radius: 15px;
+  background: #eaf8fe;
+  color: #087aa8;
+  font-size: 1.6rem;
+}
+
+.contact-channel-card h3 {
+  margin: 0 0 14px;
+  color: #20242a;
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+}
+
+.contact-channel-card p {
+  min-height: 100px;
+  margin: 0 0 22px;
+  color: #687785;
+  font-size: 0.93rem;
+  line-height: 1.85;
+}
+
+.contact-channel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #087aa8;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.contact-channel-link span {
+  transition: transform 0.2s ease;
+}
+
+.contact-channel-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* PRAYER AND PASTORAL SUPPORT */
+
+.contact-prayer-section {
+  padding-top: 110px;
+  padding-bottom: 110px;
+  background: #ffffff;
+}
+
+.contact-prayer-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.contact-prayer-copy .section-heading {
+  max-width: 500px;
+}
+
+.contact-prayer-copy .section-description {
+  max-width: 540px;
+  line-height: 1.9;
+}
+
+.contact-prayer-verse {
+  position: relative;
+  margin-top: 40px;
+  padding: 30px;
+  border-left: 4px solid #2bb3e7;
+  border-radius: 0 12px 12px 0;
+  background: #f7fcff;
+}
+
+.contact-verse-symbol {
+  display: block;
+  height: 40px;
+  color: #2bb3e7;
+  font-family: Georgia, serif;
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.contact-prayer-verse blockquote {
+  margin: 10px 0 20px;
+  color: #344b5c;
+  font-family: Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.8;
+}
+
+.contact-verse-reference {
+  color: #087aa8;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+/* PRAYER PANEL */
+
+.contact-prayer-panel {
+  padding: 42px;
+  border: 1px solid #dceef6;
+  border-radius: 20px;
+  background: #f7fcff;
+}
+
+.contact-panel-eyebrow {
+  display: block;
+  margin-bottom: 15px;
+  color: #087aa8;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.contact-prayer-panel > h3 {
+  margin: 0 0 30px;
+  color: #20242a;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.contact-support-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-support-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 23px 0;
+  border-bottom: 1px solid #dceef6;
+}
+
+.contact-support-item:first-child {
+  padding-top: 0;
+}
+
+.contact-support-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #e1f5fd;
+  color: #087aa8;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.contact-support-item h4 {
+  margin: 0 0 8px;
+  color: #20242a;
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.contact-support-item p {
+  margin: 0;
+  color: #687785;
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.contact-prayer-button {
+  width: 100%;
+  margin-top: 28px;
+  text-align: center;
+}
+
+.contact-privacy-note {
+  margin: 18px 0 0;
+  color: #687785;
+  font-size: 0.79rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* LOCATION */
+
+.contact-location-section {
+  padding-top: 105px;
+  padding-bottom: 105px;
+  background: #f7fcff;
+}
+
+.contact-location-inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.contact-location-copy .section-heading {
+  max-width: 470px;
+}
+
+.contact-location-copy .section-description {
+  max-width: 520px;
+  line-height: 1.9;
+}
+
+.contact-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.contact-address-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #e1f5fd;
+  color: #087aa8;
+  font-size: 1.5rem;
+}
+
+.contact-address div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-address strong {
+  color: #20242a;
+  font-size: 0.96rem;
+}
+
+.contact-address div span {
+  color: #687785;
+  font-size: 0.9rem;
+}
+
+.contact-location-visual {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  border: 1px solid #dceef6;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(255, 255, 255, 0.85),
+      transparent 38%
+    ),
+    linear-gradient(135deg, #dff4fc, #bdeaff);
+}
+
+.contact-location-visual-inner {
+  max-width: 360px;
+  text-align: center;
+}
+
+.contact-location-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #087aa8;
+  font-size: 2rem;
+  box-shadow: 0 8px 25px rgba(8, 122, 168, 0.1);
+}
+
+.contact-location-label {
+  display: block;
+  margin-bottom: 16px;
+  color: #087aa8;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.contact-location-visual h3 {
+  margin: 0 0 13px;
+  color: #20242a;
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  line-height: 1.35;
+}
+
+.contact-location-visual p {
+  margin: 0 0 24px;
+  color: #687785;
+  font-size: 0.9rem;
+}
+
+.contact-location-visual a {
+  color: #087aa8;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* FINAL CTA */
+
+.contact-cta-section {
+  padding: 100px 0;
+  background:
+    linear-gradient(
+      120deg,
+      #075b82,
+      #087aa8 55%,
+      #2bb3e7
+    );
+  color: #ffffff;
+  text-align: center;
+}
+
+.contact-cta-inner {
+  max-width: 850px;
+}
+
+.contact-cta-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #c9eeFC;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.contact-cta-section h2 {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.contact-cta-section h2 span {
+  color: #c9eeFC;
+}
+
+.contact-cta-section p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.contact-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.contact-cta-section .button-primary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #087aa8;
+}
+
+.contact-cta-section .button-outline {
+  border-color: rgba(255, 255, 255, 0.75);
+  color: #ffffff;
+}
+
+.contact-cta-section .button-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .contact-prayer-grid,
+  .contact-location-inner {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-channel-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-channel-card p {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .contact-hero {
+    padding: 95px 0 85px;
+  }
+
+  .contact-hero h1 {
+    font-size: clamp(2.6rem, 11vw, 3.6rem);
+  }
+
+  .contact-hero-content > p {
+    font-size: 0.98rem;
+  }
+
+  .contact-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-hero-actions .button {
+    text-align: center;
+  }
+
+  .contact-intro-section,
+  .contact-channels-section,
+  .contact-prayer-section,
+  .contact-location-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .contact-channel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-channel-card {
+    padding: 30px 25px;
+  }
+
+  .contact-prayer-panel {
+    padding: 30px 23px;
+  }
+
+  .contact-prayer-panel > h3 {
+    font-size: 1.7rem;
+  }
+
+  .contact-prayer-verse {
+    padding: 24px;
+  }
+
+  .contact-location-visual {
+    min-height: 310px;
+    padding: 25px;
+  }
+
+  .contact-cta-section {
+    padding: 75px 0;
+  }
+
+  .contact-cta-actions {
+    flex-direction: column;
+  }
+
+  .contact-cta-actions .button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+

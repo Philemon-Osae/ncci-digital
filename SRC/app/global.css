@@ -291,8 +291,11 @@ img {
   display: grid;
   place-items: center;
   padding: 35px;
-  background:
-    radial-gradient(circle at 50% 35%, #456b51, #153d2b 65%);
+  background: linear-gradient(
+  135deg,
+  #087AA8,
+  #2BB3E7
+);
   color: white;
   text-align: center;
 }

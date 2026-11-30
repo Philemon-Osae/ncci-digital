@@ -5,25 +5,27 @@
    NCCI DIGITAL — DESIGN SYSTEM
 ========================================= */
 
+
 :root {
-  --color-primary: #123d2c;
-  --color-primary-dark: #09291d;
-  --color-primary-light: #e9f0eb;
+  --color-primary: #174A91;
+  --color-primary-dark: #0C2D5B;
+  --color-primary-light: #EDF6FF;
 
-  --color-gold: #c8a45d;
-  --color-gold-light: #e8d5a9;
+  --color-gold: #58A9E8;
+  --color-gold-light: #B9DEFA;
 
-  --color-background: #faf9f5;
-  --color-surface: #ffffff;
-  --color-text: #202a24;
-  --color-muted: #737d76;
-  --color-border: #e7e8e2;
+  --color-background: #FFFFFF;
+  --color-surface: #F7FAFE;
+  --color-text: #172B45;
+  --color-muted: #687B91;
+  --color-border: #DFEAF5;
 
   --font-heading: Georgia, "Times New Roman", serif;
   --font-body: Arial, Helvetica, sans-serif;
 
   --container-width: 1240px;
 }
+
 
 * {
   box-sizing: border-box;

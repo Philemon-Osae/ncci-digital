@@ -1,12 +1,6 @@
 
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Sermons", href: "/sermons" },
-  { label: "Ministries", href: "/ministries" },
-  { label: "Events", href: "/events" },
-  { label: "Contact", href: "/contact" },
-];
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const visitHighlights = [
   {
@@ -47,51 +41,7 @@ const serviceInformation = [
 export default function VisitPage() {
   return (
     <main>
-      {/* HEADER */}
-      <header className="site-header">
-        <div className="container header-inner">
-          <a href="/" className="brand" aria-label="NCCI homepage">
-            <span className="brand-mark">NCCI</span>
-            <span className="brand-text">
-              <span className="brand-name">NEW CREATION CHAPEL</span>
-              <span className="brand-subtitle">INTERNATIONAL</span>
-            </span>
-          </a>
-
-          <nav className="desktop-nav" aria-label="Main navigation">
-            {navigation.map((item) => (
-              <a key={item.href} href={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-
-          <a href="/visit" className="button button-primary header-cta">
-            Plan a Visit
-          </a>
-
-          <details className="mobile-menu">
-            <summary aria-label="Open navigation menu">
-              <span className="menu-icon">
-                <span />
-                <span />
-                <span />
-              </span>
-            </summary>
-
-            <nav className="mobile-menu-panel" aria-label="Mobile navigation">
-              {navigation.map((item) => (
-                <a key={item.href} href={item.href}>
-                  {item.label}
-                </a>
-              ))}
-              <a href="/visit" className="mobile-visit-link">
-                Plan a Visit
-              </a>
-            </nav>
-          </details>
-        </div>
-      </header>
+      <SiteHeader activePath="/visit" />
 
       {/* HERO */}
       <section className="visit-hero">
@@ -350,87 +300,7 @@ export default function VisitPage() {
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="site-footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div className="footer-brand">
-              <a href="/" className="brand">
-                <span className="brand-mark">NCCI</span>
-
-                <span className="brand-text">
-                  <span className="brand-name">
-                    NEW CREATION CHAPEL
-                  </span>
-                  <span className="brand-subtitle">
-                    INTERNATIONAL
-                  </span>
-                </span>
-              </a>
-
-              <p className="footer-copy">
-                Discover life. Experience purpose.
-                A place to grow in faith and walk in God's purpose.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">Explore</h3>
-
-              <div className="footer-links">
-                <a href="/">Home</a>
-                <a href="/about">About NCCI</a>
-                <a href="/sermons">Sermons & Media</a>
-                <a href="/ministries">Ministries</a>
-                <a href="/events">Events</a>
-                <a href="/visit">Plan a Visit</a>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">Connect</h3>
-
-              <div className="footer-links">
-                <a
-                  href="https://www.facebook.com/newcreationchapel/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Facebook
-                </a>
-
-                <a
-                  href="https://www.instagram.com/newcreationchapel/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Instagram
-                </a>
-
-                <a
-                  href="https://www.youtube.com/@newcreationchapelinternati4210"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  YouTube
-                </a>
-
-                <a href="/contact">Contact Us</a>
-              </div>
-            </div>
-          </div>
-
-          <div className="footer-bottom">
-            <p>
-              © {new Date().getFullYear()} New Creation Chapel
-              International. All rights reserved.
-            </p>
-
-            <span>Built to serve the NCCI family.</span>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }
-

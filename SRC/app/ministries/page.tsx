@@ -1,5 +1,6 @@
 
-import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const ministries = [
   {
@@ -9,7 +10,6 @@ const ministries = [
     category: "Youth Ministry",
     description:
       "A ministry for young people to connect, grow in faith, discover purpose and make a meaningful impact in their generation.",
-    image: "/images/ministries/people-of-productivity.jpg",
   },
   {
     number: "02",
@@ -18,7 +18,6 @@ const ministries = [
     category: "Men's Ministry",
     description:
       "A fellowship providing opportunities for men to grow spiritually, build brotherhood and serve God and the church.",
-    image: "/images/ministries/mens-fellowship.jpg",
   },
   {
     number: "03",
@@ -27,7 +26,6 @@ const ministries = [
     category: "Women's Ministry",
     description:
       "A community encouraging women to grow in faith, strengthen one another and serve through Christian fellowship.",
-    image: "/images/ministries/womens-fellowship.jpg",
   },
   {
     number: "04",
@@ -36,7 +34,6 @@ const ministries = [
     category: "Church Choir",
     description:
       "The church choir, ministering through music, praise and worship to glorify God and lead the congregation in worship.",
-    image: "/images/ministries/voices-of-creation.jpg",
   },
   {
     number: "05",
@@ -45,7 +42,6 @@ const ministries = [
     category: "Singing Ministry",
     description:
       "A distinct singing group expressing faith and worship through music as part of the church's ministry life.",
-    image: "/images/ministries/creation-fold.jpg",
   },
   {
     number: "06",
@@ -54,174 +50,174 @@ const ministries = [
     category: "Campus Ministry",
     description:
       "A campus ministry at the University of Ghana, Legon, connecting students through Christian fellowship and discipleship.",
-    image: "/images/ministries/creation-campus-ministry.jpg",
   },
 ];
 
 export default function MinistriesPage() {
   return (
-    <main className="ministries-page">
-      {/* HERO */}
-      <section className="ministries-hero">
-        <div className="container ministries-hero-content">
-          <p className="ministries-eyebrow">
-            CONNECT · GROW · SERVE
-          </p>
+    <>
+      <SiteHeader activePath="/ministries" />
 
-          <h1>
-            Find your place.
-            <br />
-            <span>Grow together.</span>
-          </h1>
-
-          <p>
-            Discover the ministries and fellowships of
-            New Creation Chapel International. There is
-            a place for you to connect, develop your faith
-            and serve alongside others.
-          </p>
-
-          <div className="ministries-breadcrumb">
-            <a href="/">Home</a>
-            <span>/</span>
-            <span>Ministries</span>
-          </div>
-        </div>
-      </section>
-
-      {/* INTRODUCTION */}
-      <section className="section">
-        <div className="container ministries-intro">
-          <div>
-            <p className="section-label">
-              LIFE IN OUR CHURCH
+      <main className="ministries-page">
+        {/* HERO */}
+        <section className="ministries-hero">
+          <div className="container ministries-hero-content">
+            <p className="ministries-eyebrow">
+              CONNECT · GROW · SERVE
             </p>
 
-            <h2 className="section-heading">
-              Faith grows stronger together.
-            </h2>
+            <h1>
+              Find your place.
+              <br />
+              <span>Grow together.</span>
+            </h1>
+
+            <p>
+              Discover the ministries and fellowships of
+              New Creation Chapel International. There is
+              a place for you to connect, develop your faith
+              and serve alongside others.
+            </p>
+
+            <div className="ministries-breadcrumb">
+              <a href="/">Home</a>
+              <span>/</span>
+              <span>Ministries</span>
+            </div>
           </div>
+        </section>
 
-          <p className="section-description">
-            Our ministries and fellowships provide
-            opportunities to build relationships, grow
-            spiritually and participate in the life of
-            the church. Explore the different groups
-            and discover where you can connect.
-          </p>
-        </div>
-      </section>
-
-      {/* MINISTRY DIRECTORY */}
-      <section className="ministries-directory">
-        <div className="container">
-          <div className="ministries-directory-heading">
+        {/* INTRODUCTION */}
+        <section className="section">
+          <div className="container ministries-intro">
             <div>
               <p className="section-label">
-                OUR MINISTRY FAMILY
+                LIFE IN OUR CHURCH
               </p>
 
               <h2 className="section-heading">
-                Discover our ministries.
+                Faith grows stronger together.
               </h2>
             </div>
 
             <p className="section-description">
-              Six ministry groups. One church family.
+              Our ministries and fellowships provide
+              opportunities to build relationships, grow
+              spiritually and participate in the life of
+              the church. Explore the different groups
+              and discover where you can connect.
             </p>
           </div>
+        </section>
 
-          <div className="ministries-card-grid">
-            {ministries.map((ministry) => (
-              <article
-                className="ministry-feature-card"
-                key={ministry.number}
-              ><div className="ministry-image">
-  <span className="ministry-image-number">
-    {ministry.number}
-  </span>
+        {/* MINISTRY DIRECTORY */}
+        <section className="ministries-directory">
+          <div className="container">
+            <div className="ministries-directory-heading">
+              <div>
+                <p className="section-label">
+                  OUR MINISTRY FAMILY
+                </p>
 
-  <span className="ministry-image-abbreviation">
-    {ministry.abbreviation}
-  </span>
+                <h2 className="section-heading">
+                  Discover our ministries.
+                </h2>
+              </div>
 
-  <span className="ministry-image-caption">
-    NEW CREATION CHAPEL INTERNATIONAL
-  </span>
-</div>
+              <p className="section-description">
+                Six ministry groups. One church family.
+              </p>
+            </div>
 
-                  <span className="ministry-image-number">
-                    {ministry.number}
-                  </span>
-                </div>
+            <div className="ministries-card-grid">
+              {ministries.map((ministry) => (
+                <article
+                  className="ministry-feature-card"
+                  key={ministry.number}
+                >
+                  <div className="ministry-image">
+                    <span className="ministry-image-number">
+                      {ministry.number}
+                    </span>
 
-                <div className="ministry-feature-content">
-                  <p className="ministry-category">
-                    {ministry.category}
-                  </p>
+                    <span className="ministry-image-abbreviation">
+                      {ministry.abbreviation}
+                    </span>
 
-                  <h3>{ministry.name}</h3>
+                    <span className="ministry-image-caption">
+                      NEW CREATION CHAPEL INTERNATIONAL
+                    </span>
+                  </div>
 
-                  <p className="ministry-abbreviation">
-                    {ministry.abbreviation}
-                  </p>
+                  <div className="ministry-feature-content">
+                    <p className="ministry-category">
+                      {ministry.category}
+                    </p>
 
-                  <p className="ministry-description">
-                    {ministry.description}
-                  </p>
+                    <h3>{ministry.name}</h3>
 
-                  <a
-                    href="/contact"
-                    className="ministry-discover-link"
-                  >
-                    ENQUIRE ABOUT THIS MINISTRY
-                    <span>→</span>
-                  </a>
-                </div>
-              </article>
-            ))}
+                    <p className="ministry-abbreviation">
+                      {ministry.abbreviation}
+                    </p>
+
+                    <p className="ministry-description">
+                      {ministry.description}
+                    </p>
+
+                    <a
+                      href="/contact"
+                      className="ministry-discover-link"
+                    >
+                      ENQUIRE ABOUT THIS MINISTRY
+                      <span>→</span>
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* GET INVOLVED */}
-      <section className="ministries-involvement">
-        <div className="container ministries-involvement-inner">
-          <div>
-            <p className="section-label">
-              TAKE YOUR NEXT STEP
-            </p>
+        {/* GET INVOLVED */}
+        <section className="ministries-involvement">
+          <div className="container ministries-involvement-inner">
+            <div>
+              <p className="section-label">
+                TAKE YOUR NEXT STEP
+              </p>
 
-            <h2>
-              Ready to get connected?
-            </h2>
+              <h2>
+                Ready to get connected?
+              </h2>
 
-            <p>
-              We would love to help you find a ministry
-              where you can build relationships, grow
-              in faith and become more involved in
-              church life.
-            </p>
+              <p>
+                We would love to help you find a ministry
+                where you can build relationships, grow
+                in faith and become more involved in
+                church life.
+              </p>
+            </div>
+
+            <div className="ministries-involvement-actions">
+              <a
+                href="/contact"
+                className="button button-primary"
+              >
+                GET IN TOUCH →
+              </a>
+
+              <a
+                href="/visit"
+                className="button button-outline"
+              >
+                PLAN A VISIT
+              </a>
+            </div>
           </div>
+        </section>
+      </main>
 
-          <div className="ministries-involvement-actions">
-            <a
-              href="/contact"
-              className="button button-primary"
-            >
-              GET IN TOUCH →
-            </a>
-
-            <a
-              href="/visit"
-              className="button button-outline"
-            >
-              PLAN A VISIT
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
+      <SiteFooter />
+    </>
   );
 }
-

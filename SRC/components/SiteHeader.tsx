@@ -8,6 +8,7 @@ type SiteHeaderProps = {
 const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Leadership", href: "/leadership" },
   { label: "Sermons", href: "/sermons" },
   { label: "Ministries", href: "/ministries" },
   { label: "Events", href: "/events" },

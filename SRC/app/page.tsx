@@ -1,5 +1,6 @@
 
-import Image from "next/image";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const ministries = [
   {
@@ -46,80 +47,10 @@ const ministries = [
   },
 ];
 
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Sermons", href: "/sermons" },
-  { label: "Ministries", href: "/ministries" },
-  { label: "Events", href: "/events" },
-  { label: "Contact", href: "/contact" },
-];
-
 export default function HomePage() {
   return (
     <>
-      {/* HEADER */}
-      <header className="site-header">
-        <div className="container header-inner">
-          <a
-            href="/"
-            className="brand"
-            aria-label="New Creation Chapel International home"
-          >
-            <Image
-              src="/images/ncci-logo.png"
-              alt="New Creation Chapel International logo"
-              width={190}
-              height={76}
-              priority
-              className="brand-logo"
-            />
-          </a>
-
-          <nav
-            className="desktop-nav"
-            aria-label="Main navigation"
-          >
-            {navigation.map((item) => (
-              <a key={item.label} href={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-
-          <a href="/visit" className="header-cta">
-            PLAN A VISIT
-          </a>
-
-          {/* MOBILE MENU */}
-          <details className="mobile-menu">
-            <summary aria-label="Open navigation menu">
-              <span>MENU</span>
-              <span className="menu-icon" aria-hidden="true">
-                ☰
-              </span>
-            </summary>
-
-            <nav
-              className="mobile-menu-panel"
-              aria-label="Mobile navigation"
-            >
-              {navigation.map((item) => (
-                <a key={item.label} href={item.href}>
-                  {item.label}
-                </a>
-              ))}
-
-              <a
-                href="/visit"
-                className="mobile-visit-link"
-              >
-                PLAN A VISIT →
-              </a>
-            </nav>
-          </details>
-        </div>
-      </header>
+      <SiteHeader activePath="/" />
 
       <main>
         {/* HERO */}
@@ -332,77 +263,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* FOOTER */}
-      <footer className="site-footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div>
-              <h2 className="footer-heading">
-                New Creation Chapel International
-              </h2>
-
-              <p className="footer-copy">
-                A place of worship, spiritual growth,
-                fellowship and purposeful living.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">
-                Explore
-              </h3>
-
-              <div className="footer-links">
-                {navigation.map((item) => (
-                  <a key={item.label} href={item.href}>
-                    {item.label}
-                  </a>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">
-                Find Us
-              </h3>
-
-              <p className="footer-copy">
-                South Tesano, Accra, Ghana
-                <br />
-                Headquarters
-              </p>
-
-              <p
-                className="footer-copy"
-                style={{ marginTop: 12 }}
-              >
-                <a href="https://www.facebook.com/newcreationchapel/">
-                  Facebook
-                </a>
-                {" · "}
-                <a href="https://www.instagram.com/newcreationchapel/">
-                  Instagram
-                </a>
-                {" · "}
-                <a href="https://www.youtube.com/@newcreationchapelinternati4210">
-                  YouTube
-                </a>
-              </p>
-            </div>
-          </div>
-
-          <div className="footer-bottom">
-            <p>
-              © {new Date().getFullYear()} New Creation Chapel
-              International. All rights reserved.
-            </p>
-
-            <p>
-              Built with purpose. NCCI Digital.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }

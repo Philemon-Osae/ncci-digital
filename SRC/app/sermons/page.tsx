@@ -1,13 +1,6 @@
 
-
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Sermons", href: "/sermons" },
-  { label: "Ministries", href: "/ministries" },
-  { label: "Events", href: "/events" },
-  { label: "Contact", href: "/contact" },
-];
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 
 const facebookPage =
   "https://www.facebook.com/newcreationchapel/";
@@ -18,66 +11,7 @@ const youtubeChannel =
 export default function SermonsPage() {
   return (
     <>
-      {/* HEADER */}
-      <header className="site-header">
-        <div className="container header-inner">
-          <a
-            href="/"
-            className="brand"
-            aria-label="New Creation Chapel International home"
-          >
-            <span className="brand-name">NEW CREATION</span>
-            <span className="brand-subtitle">
-              CHAPEL INTERNATIONAL
-            </span>
-          </a>
-
-          <nav className="desktop-nav" aria-label="Main navigation">
-            {navigation.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className={
-                  item.href === "/sermons" ? "active-link" : ""
-                }
-                aria-current={
-                  item.href === "/sermons" ? "page" : undefined
-                }
-              >
-                {item.label}
-              </a>
-            ))}
-          </nav>
-
-          <a href="/visit" className="header-cta">
-            PLAN A VISIT
-          </a>
-
-          <details className="mobile-menu">
-            <summary aria-label="Open navigation menu">
-              <span>MENU</span>
-              <span className="menu-icon" aria-hidden="true">
-                ☰
-              </span>
-            </summary>
-
-            <nav
-              className="mobile-menu-panel"
-              aria-label="Mobile navigation"
-            >
-              {navigation.map((item) => (
-                <a key={item.href} href={item.href}>
-                  {item.label}
-                </a>
-              ))}
-
-              <a href="/visit" className="mobile-visit-link">
-                PLAN A VISIT →
-              </a>
-            </nav>
-          </details>
-        </div>
-      </header>
+      <SiteHeader activePath="/sermons" />
 
       <main>
         {/* HERO */}
@@ -303,6 +237,7 @@ export default function SermonsPage() {
               <div className="livestream-panel-footer">
                 <div>
                   <strong>NCCI Live Services</strong>
+
                   <span>
                     Follow our Facebook page for livestream
                     announcements.
@@ -331,70 +266,17 @@ export default function SermonsPage() {
               </p>
             </div>
 
-            <a href="/visit" className="sermons-cta-button">
+            <a
+              href="/visit"
+              className="sermons-cta-button"
+            >
               PLAN YOUR VISIT →
             </a>
           </div>
         </section>
       </main>
 
-      {/* FOOTER */}
-      <footer className="site-footer">
-        <div className="container">
-          <div className="footer-grid">
-            <div>
-              <a href="/" className="brand footer-brand">
-                <span className="brand-name">
-                  NEW CREATION
-                </span>
-
-                <span className="brand-subtitle">
-                  CHAPEL INTERNATIONAL
-                </span>
-              </a>
-
-              <p className="footer-copy">
-                Discover life. Experience purpose.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">Explore</h3>
-
-              <div className="footer-links">
-                <a href="/about">About NCCI</a>
-                <a href="/ministries">Our Ministries</a>
-                <a href="/sermons">Sermons & Media</a>
-                <a href="/events">Events</a>
-              </div>
-            </div>
-
-            <div>
-              <h3 className="footer-heading">Connect</h3>
-
-              <div className="footer-links">
-                <a href="/visit">Plan a Visit</a>
-                <a href="/contact">Contact Us</a>
-                <a href="/contact">Prayer & Counselling</a>
-                <a
-                  href={facebookPage}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Facebook
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="footer-bottom">
-            <p>
-              © {new Date().getFullYear()} New Creation Chapel
-              International. All rights reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }

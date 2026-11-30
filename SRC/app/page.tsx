@@ -1,4 +1,6 @@
 
+import Image from "next/image";
+
 const ministries = [
   {
     number: "01",
@@ -59,17 +61,25 @@ export default function HomePage() {
       {/* HEADER */}
       <header className="site-header">
         <div className="container header-inner">
-          <a href="/" className="brand">
-            <div className="brand-mark">N</div>
-            <div>
-              <div className="brand-name">NEW CREATION</div>
-              <div className="brand-subtitle">
-                CHAPEL INTERNATIONAL
-              </div>
-            </div>
+          <a
+            href="/"
+            className="brand"
+            aria-label="New Creation Chapel International home"
+          >
+            <Image
+              src="/images/ncci-logo.png"
+              alt="New Creation Chapel International logo"
+              width={190}
+              height={76}
+              priority
+              className="brand-logo"
+            />
           </a>
 
-          <nav className="desktop-nav" aria-label="Main navigation">
+          <nav
+            className="desktop-nav"
+            aria-label="Main navigation"
+          >
             {navigation.map((item) => (
               <a key={item.label} href={item.href}>
                 {item.label}
@@ -80,6 +90,34 @@ export default function HomePage() {
           <a href="/visit" className="header-cta">
             PLAN A VISIT
           </a>
+
+          {/* MOBILE MENU */}
+          <details className="mobile-menu">
+            <summary aria-label="Open navigation menu">
+              <span>MENU</span>
+              <span className="menu-icon" aria-hidden="true">
+                ☰
+              </span>
+            </summary>
+
+            <nav
+              className="mobile-menu-panel"
+              aria-label="Mobile navigation"
+            >
+              {navigation.map((item) => (
+                <a key={item.label} href={item.href}>
+                  {item.label}
+                </a>
+              ))}
+
+              <a
+                href="/visit"
+                className="mobile-visit-link"
+              >
+                PLAN A VISIT →
+              </a>
+            </nav>
+          </details>
         </div>
       </header>
 
@@ -106,11 +144,17 @@ export default function HomePage() {
               </p>
 
               <div className="hero-actions">
-                <a href="/visit" className="button button-primary">
+                <a
+                  href="/visit"
+                  className="button button-primary"
+                >
                   PLAN YOUR VISIT <span>→</span>
                 </a>
 
-                <a href="/sermons" className="button button-outline">
+                <a
+                  href="/sermons"
+                  className="button button-outline"
+                >
                   EXPLORE SERMONS <span>↗</span>
                 </a>
               </div>
@@ -126,7 +170,9 @@ export default function HomePage() {
         <section className="section">
           <div className="container welcome-grid">
             <div>
-              <p className="section-label">YOU ARE WELCOME HERE</p>
+              <p className="section-label">
+                YOU ARE WELCOME HERE
+              </p>
 
               <h2 className="section-heading">
                 More than a church.
@@ -144,7 +190,10 @@ export default function HomePage() {
               </p>
 
               <div style={{ marginTop: 30 }}>
-                <a href="/about" className="button button-primary">
+                <a
+                  href="/about"
+                  className="button button-primary"
+                >
                   DISCOVER NCCI →
                 </a>
               </div>
@@ -162,7 +211,9 @@ export default function HomePage() {
         {/* MINISTRIES */}
         <section className="section">
           <div className="container">
-            <p className="section-label">FIND YOUR PLACE</p>
+            <p className="section-label">
+              FIND YOUR PLACE
+            </p>
 
             <h2 className="section-heading">
               There is a place for you.
@@ -203,7 +254,10 @@ export default function HomePage() {
             </div>
 
             <div style={{ marginTop: 35 }}>
-              <a href="/ministries" className="button button-primary">
+              <a
+                href="/ministries"
+                className="button button-primary"
+              >
                 EXPLORE ALL MINISTRIES →
               </a>
             </div>
@@ -213,7 +267,9 @@ export default function HomePage() {
         {/* EVENTS */}
         <section className="section events-section">
           <div className="container">
-            <p className="section-label">WHAT'S HAPPENING</p>
+            <p className="section-label">
+              WHAT'S HAPPENING
+            </p>
 
             <h2 className="section-heading">
               Life at NCCI.
@@ -236,7 +292,10 @@ export default function HomePage() {
               </p>
 
               <div style={{ marginTop: 25 }}>
-                <a href="/events" className="button button-primary">
+                <a
+                  href="/events"
+                  className="button button-primary"
+                >
                   VIEW CHURCH EVENTS →
                 </a>
               </div>
@@ -247,7 +306,9 @@ export default function HomePage() {
         {/* VISITOR CTA */}
         <section className="cta-section">
           <div className="container">
-            <p className="section-label">YOUR NEXT CHAPTER STARTS HERE</p>
+            <p className="section-label">
+              YOUR NEXT CHAPTER STARTS HERE
+            </p>
 
             <h2 className="section-heading">
               We would love to welcome you.
@@ -260,7 +321,10 @@ export default function HomePage() {
             </p>
 
             <div style={{ marginTop: 30 }}>
-              <a href="/visit" className="button button-primary">
+              <a
+                href="/visit"
+                className="button button-primary"
+              >
                 PLAN YOUR FIRST VISIT →
               </a>
             </div>
@@ -284,7 +348,9 @@ export default function HomePage() {
             </div>
 
             <div>
-              <h3 className="footer-heading">Explore</h3>
+              <h3 className="footer-heading">
+                Explore
+              </h3>
 
               <div className="footer-links">
                 {navigation.map((item) => (
@@ -296,7 +362,9 @@ export default function HomePage() {
             </div>
 
             <div>
-              <h3 className="footer-heading">Find Us</h3>
+              <h3 className="footer-heading">
+                Find Us
+              </h3>
 
               <p className="footer-copy">
                 South Tesano, Accra, Ghana
@@ -304,7 +372,10 @@ export default function HomePage() {
                 Headquarters
               </p>
 
-              <p className="footer-copy" style={{ marginTop: 12 }}>
+              <p
+                className="footer-copy"
+                style={{ marginTop: 12 }}
+              >
                 <a href="https://www.facebook.com/newcreationchapel/">
                   Facebook
                 </a>
@@ -326,7 +397,9 @@ export default function HomePage() {
               International. All rights reserved.
             </p>
 
-            <p>Built with purpose. NCCI Digital.</p>
+            <p>
+              Built with purpose. NCCI Digital.
+            </p>
           </div>
         </div>
       </footer>

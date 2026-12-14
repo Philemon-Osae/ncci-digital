@@ -1,6 +1,23 @@
-
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import "./pages.css";
+
+const headingFont = Playfair_Display({
+  subsets: ["latin"],
+  variable: "--font-heading-loaded",
+  display: "swap",
+});
+
+const bodyFont = Inter({
+  subsets: ["latin"],
+  variable: "--font-body-loaded",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  themeColor: "#087AA8",
+};
 
 export const metadata: Metadata = {
   title: {
@@ -28,11 +45,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${headingFont.variable} ${bodyFont.variable}`}>
       <body>{children}</body>
     </html>
   );
